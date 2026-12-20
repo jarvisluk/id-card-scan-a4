@@ -127,4 +127,4 @@ tests/         # regression tests on synthetic images only
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT-NC (Non-Commercial) — see [LICENSE](LICENSE).

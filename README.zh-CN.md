@@ -121,4 +121,4 @@ tests/         # 仅用合成图像的回归测试
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。
+MIT-NC（禁止商用） ， 见 [LICENSE](LICENSE)。
